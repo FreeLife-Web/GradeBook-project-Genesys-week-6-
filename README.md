@@ -36,3 +36,43 @@ This project demonstrates core JavaScript concepts like:
 
 ## 📁 Project Structure
 
+GradeBook-project-Genesys-week-6/
+│
+├── index.html # Main structure
+├── style.css # Styling and layout
+├── script.js # Core logic and interactivity
+└── README.md # Project documentation
+
+
+---
+
+## ⚙️ How to Run
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/FreeLife-Web/GradeBook-project-Genesys-week-6-.git
+2.   Open the project folder
+cd GradeBook-project-Genesys-week-6-
+Open index.html in your browser (or use Live Server in VS Code).
+
+Check your browser console (Ctrl + Shift + J in Chrome) to see your GradeBook output.
+
+🧠 What I Learned
+
+How to use loops and conditions in JavaScript
+
+How to manipulate the DOM to show results
+
+How to structure a small web project
+
+Basic Git and GitHub usage for project management
+
+📜 License
+
+This project is open source under the MIT License.
+Feel free to modify and learn from it.
+
+👨‍💻 Author
+
+FreeLife-Web
+📎 GitHub: @FreeLife-Web
